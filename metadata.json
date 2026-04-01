@@ -1,0 +1,8 @@
+{
+  "name": "AI Farmer Assistant",
+  "description": "AI-powered tool for crop disease detection, fertilizer recommendations, and weather updates.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
